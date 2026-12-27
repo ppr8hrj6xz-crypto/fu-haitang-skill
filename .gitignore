@@ -1,0 +1,6 @@
+# Local runtime/tool state
+.last-update-check
+.validation/
+node_modules/
+.DS_Store
+Thumbs.db
